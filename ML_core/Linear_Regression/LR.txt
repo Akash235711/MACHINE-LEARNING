@@ -1,0 +1,28 @@
+1.simple linear regression input = 1
+2.multiple linear regression input > 1
+3.polynomial linear regression = if data is not linear
+
+simple linear regression 
+
+so simple linear regression we can find best fit line.The equation of this line is:
+y = mx + c
+finding m and b are two approaches 
+1.closed form solution = direct formula (ols) = lower dimentation = class linear regression
+2.Non closed form solution = gradient descent = higher descession = class sdg regressor
+
+ols solution:
+b = y(bar) - m*x(bar)
+
+m = ((xi - x(bar))(yi - y(bar))/(xi - x(bar))^2) from i = 1 to n
+
+regression metrix
+1.MAE = mean absoulte error
+2.MSE = mean square error
+3.RMSE = root of MSE
+4.r2 score = performance of model
+    formula = 1 - (sum of square  regression line)/(sum of square mean line)
+5.adjusted r2 score
+    r2^2 = (1 -r2)*(n-1)/(n-1-k) n = number of row
+                                 k =  feauture
+
+

@@ -1,0 +1,6 @@
+How the coefficient get affected ??
+coefficient are decresed but never be zero
+2.higher values are impacted more?
+yes decresed more
+3.bias variance tradeoff
+4.impacted of loss function in lamda
