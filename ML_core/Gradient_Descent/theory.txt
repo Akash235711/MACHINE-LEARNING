@@ -1,0 +1,20 @@
+gradient descent is a optimization algorithm which gives you minimum of any 
+diffentiable function
+you are in the any point of the function now think that m is fixed so your loss
+function depend on b 
+ L propotional b2
+ at any point check the slope
+ the eq_new_point = slope_old - cur_slope
+ this tell direction
+eq_new_point = slope_old - cur_slope(rate)
+when stop
+1.new - cur < 0
+2.more iteration
+
+
+if m and b are not constant
+1.random value of m and b
+2.epochs = 100 and learning rate = 0.01
+for i in epochs:
+    b = b - lr*slope
+    m = m - lr*slope
