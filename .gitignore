@@ -5,3 +5,8 @@ ML_core/Linear_Regression/data
 ML_core/PCA/data
 Prerequisitory/Pandas_Practice/Data
 >>>>>>> a66f000 (Add ML core and preprocessing notebooks)
+
+# Ignore dataset folders
+ML_core/Linear_Regression/data/
+ML_core/PCA/data/
+Prerequisitory/Pandas_Practice/Data/
